@@ -39,7 +39,7 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=im0xfay&show_icons=true&hide_rank=false&count_private=true&include_all_commits=true&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="stats"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=im0xfay&background=0a0007&border=6A0572&stroke=6A0572&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=B48EAD&dates=8B8B8B&currStreakNum=C084FC&sideNums=C084FC" alt="streak"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=im0xfay&background=0a0007&border=6A0572&stroke=6A0572&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=B48EAD&dates=8B8B8B&currStreakNum=C084FC&sideNums=C084FC" alt="streak"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=im0xfay&layout=compact&langs_count=8&hide=html,css&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="languages"/>
 
@@ -114,31 +114,31 @@ SKIP → CLEAN → INFO → UNKNOWN → VULN → PWN
 | Repository | Focus | Stack |
 |---|:--|:--|
 | [`CVE-2026-142142`](https://github.com/im0xfay/CVE-2026-142142) | Fabrik <=5.5 unauth placeholder code injection -> RCE. PoC (menu-first), lab recipe, full sin… | `Python` |
-| [`CVE-2026-120523`](https://github.com/im0xfay/CVE-2026-120523) | UserPro <=5.1.17 unauth privilege escalation to administrator via form_role (PoC, lab recipe,… | `Python` |
-| [`CVE-2026-83529-FEU`](https://github.com/im0xfay/CVE-2026-83529-FEU) | Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC | `PHP` |
-| [`CVE-2026-144346`](https://github.com/im0xfay/CVE-2026-144346) | JetAppointment <= 2.5.3 - unauthenticated PHP Object Injection via meta field in appointment… | `PHP` |
-| [`0xfay-lab-verified`](https://github.com/im0xfay/0xfay-lab-verified) | lab-verified CVE PoC audit — 32 verified, evidence-backed, no false claims | `Python` |
-| [`CVE-2026-126542`](https://github.com/im0xfay/CVE-2026-126542) | WWBN AVideo LoginWordPress unauthenticated account takeover — PoC, lab, root cause analysis | `Python` |
-| [`CVE-2026-136988`](https://github.com/im0xfay/CVE-2026-136988) | Extra Product Options & Add-Ons for WooCommerce <= 7.6.2 — unauthenticated arbitrary file upl… | `Python` |
-| [`CVE-2026-124997`](https://github.com/im0xfay/CVE-2026-124997) | WP Remote Users Sync <=2.3.0 unauthenticated privilege escalation → account takeover. PoC, la… | `Python` |
-| [`CVE-2026-18322`](https://github.com/im0xfay/CVE-2026-18322) | Smart Popup by Supsystic <=1.12.0: unauth nonce leak -> admin privesc -> RCE. PoC + lab notes… | `PHP` |
-| [`CVE-2026-7275`](https://github.com/im0xfay/CVE-2026-7275) | (MSA-26-0006 / MDL-88423) — Moodle repository_googledocs path traversal to RCE: operator PoC,… | `Python` |
-| [`CVE-2026-PHP-SESSION-CHAIN`](https://github.com/im0xfay/CVE-2026-PHP-SESSION-CHAIN) | + CVE-2026-126714 (phpAfterShell) — analysis, lab reproduction with a real Guzzle gadget chai… | `Python` |
-| [`CVE-2026-123007`](https://github.com/im0xfay/CVE-2026-123007) | nginx2shell (CVE-2026-123007 / CVE-2026-123633) — analisa root cause + kenapa ini TIDAK layak… | `Python` |
 | [`CVE-2026-124990`](https://github.com/im0xfay/CVE-2026-124990) | Masteriyo LMS <= 3.5.1 unauthenticated PHP object injection (Guzzle FileCookieJar gadget) to… | `Python` |
-| [`CVE-2026-121684`](https://github.com/im0xfay/CVE-2026-121684) | Soledad WordPress theme <= 8.7.7 unauthenticated shortcode-allowlist bypass leading to path-t… | `Python` |
-| [`CVE-2026-68982`](https://github.com/im0xfay/CVE-2026-68982) | Apache Airflow CeleryExecutor unauthenticated callback RCE (poC + lab + analysis) | `Python` |
-| [`CVE-2026-125855`](https://github.com/im0xfay/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System <= 3.3.9 — unauthenticated PHP Object Inj… | `Python` |
-| [`CVE-2026-126173`](https://github.com/im0xfay/CVE-2026-126173) | AutomatorWP Pro Webhooks add-on <= 1.4.4 unauthenticated arbitrary user password reset -> acc… | `PHP` |
-| [`CVE-2026-119077`](https://github.com/im0xfay/CVE-2026-119077) | ELEX HelpDesk & Customer Support Ticket System <= 3.3.9: unauthenticated PHP object injection… | `Python` |
-| [`MEGAPACK`](https://github.com/im0xfay/MEGAPACK) | Unified multi-CVE scanner & exploiter — 52 modules for Joomla Core, Joomla Extensions and Wor… | `Python` |
-| [`CVE-ARFORMS`](https://github.com/im0xfay/CVE-ARFORMS) | ARForms unauth file upload → RCE PoCs (CVE-2026-111190 / 12424 / 12427) — ARForms 7.x + 6.x,… | `Python` |
+| [`CVE-2026-126542`](https://github.com/im0xfay/CVE-2026-126542) | WWBN AVideo LoginWordPress unauthenticated account takeover — PoC, lab, root cause analysis | `Python` |
+| [`CVE-2026-83529-FEU`](https://github.com/im0xfay/CVE-2026-83529-FEU) | Front End Users <=3.2.35 unauth WP account takeover / admin creation PoC | `PHP` |
+| [`0xfay-lab-verified`](https://github.com/im0xfay/0xfay-lab-verified) | lab-verified CVE PoC audit — 32 verified, evidence-backed, no false claims | `Python` |
 | [`CVE-2026-126537`](https://github.com/im0xfay/CVE-2026-126537) | Ninja Forms File Uploads <= 3.3.36: unauthenticated arbitrary file deletion/read via files[].… | `Hack` |
-| [`gh-achievements`](https://github.com/im0xfay/gh-achievements) | Catatan & dokumentasi GitHub Achievements | `Python` |
-| [`CWP2SHELL`](https://github.com/im0xfay/CWP2SHELL) | Control Web Panel < 1.29 — 10-CVE chain: unauth module dispatch -> hosting RCE -> loopback AP… | `Python` |
-| [`CVE-2026-89324`](https://github.com/im0xfay/CVE-2026-89324) | Basel Post Types ≤ 1.18 unauthenticated auth bypass (forged Opauth callback → admin takeover)… | `Python` |
-| [`CVE-2026-110468-110469-WIDZIALNI`](https://github.com/im0xfay/CVE-2026-110468-110469-WIDZIALNI) | / CVE-2026-110469 — WidzialniCMS < 2.5 unauthenticated arbitrary file upload → RCE. Tool, lab… | `Python` |
 | [`CVE-2026-118423`](https://github.com/im0xfay/CVE-2026-118423) | WP Libre Form <= 1.5.0.1 unauthenticated file upload to RCE (PoC, lab-verified) | `Python` |
+| [`CVE-2026-110468-110469-WIDZIALNI`](https://github.com/im0xfay/CVE-2026-110468-110469-WIDZIALNI) | CVE-2026-110469 — WidzialniCMS < 2.5 unauthenticated arbitrary file upload → RCE. Tool, lab,… | `Python` |
+| [`CVE-2026-89324`](https://github.com/im0xfay/CVE-2026-89324) | Basel Post Types ≤ 1.18 unauthenticated auth bypass (forged Opauth callback → admin takeover)… | `Python` |
+| [`CWP2SHELL`](https://github.com/im0xfay/CWP2SHELL) | Control Web Panel < 1.29 — 10-CVE chain: unauth module dispatch -> hosting RCE -> loopback AP… | `Python` |
+| [`gh-achievements`](https://github.com/im0xfay/gh-achievements) | Catatan & dokumentasi GitHub Achievements | `Python` |
+| [`CVE-ARFORMS`](https://github.com/im0xfay/CVE-ARFORMS) | ARForms unauth file upload → RCE PoCs (CVE-2026-111190 / 12424 / 12427) — ARForms 7.x + 6.x,… | `Python` |
+| [`MEGAPACK`](https://github.com/im0xfay/MEGAPACK) | Unified multi-CVE scanner & exploiter — 52 modules for Joomla Core, Joomla Extensions and Wor… | `Python` |
+| [`CVE-2026-119077`](https://github.com/im0xfay/CVE-2026-119077) | ELEX HelpDesk & Customer Support Ticket System <= 3.3.9: unauthenticated PHP object injection… | `Python` |
+| [`CVE-2026-121684`](https://github.com/im0xfay/CVE-2026-121684) | Soledad WordPress theme <= 8.7.7 unauthenticated shortcode-allowlist bypass leading to path-t… | `Python` |
+| [`CVE-2026-126173`](https://github.com/im0xfay/CVE-2026-126173) | AutomatorWP Pro Webhooks add-on <= 1.4.4 unauthenticated arbitrary user password reset -> acc… | `PHP` |
+| [`CVE-2026-125855`](https://github.com/im0xfay/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System <= 3.3.9 — unauthenticated PHP Object Inj… | `Python` |
+| [`CVE-2026-68982`](https://github.com/im0xfay/CVE-2026-68982) | Apache Airflow CeleryExecutor unauthenticated callback RCE (poC + lab + analysis) | `Python` |
+| [`CVE-2026-123007`](https://github.com/im0xfay/CVE-2026-123007) | nginx2shell (CVE-2026-123007 / CVE-2026-123633) — analisa root cause + kenapa ini TIDAK layak… | `Python` |
+| [`CVE-2026-136988`](https://github.com/im0xfay/CVE-2026-136988) | Extra Product Options & Add-Ons for WooCommerce <= 7.6.2 — unauthenticated arbitrary file upl… | `Python` |
+| [`CVE-2026-PHP-SESSION-CHAIN`](https://github.com/im0xfay/CVE-2026-PHP-SESSION-CHAIN) | + CVE-2026-126714 (phpAfterShell) — analysis, lab reproduction with a real Guzzle gadget chai… | `Python` |
+| [`CVE-2026-7275`](https://github.com/im0xfay/CVE-2026-7275) | (MSA-26-0006 / MDL-88423) — Moodle repository_googledocs path traversal to RCE: operator PoC,… | `Python` |
+| [`CVE-2026-18322`](https://github.com/im0xfay/CVE-2026-18322) | Smart Popup by Supsystic <=1.12.0: unauth nonce leak -> admin privesc -> RCE. PoC + lab notes… | `PHP` |
+| [`CVE-2026-124997`](https://github.com/im0xfay/CVE-2026-124997) | WP Remote Users Sync <=2.3.0 unauthenticated privilege escalation → account takeover. PoC, la… | `Python` |
+| [`CVE-2026-144346`](https://github.com/im0xfay/CVE-2026-144346) | JetAppointment <= 2.5.3 - unauthenticated PHP Object Injection via meta field in appointment… | `PHP` |
+| [`CVE-2026-120523`](https://github.com/im0xfay/CVE-2026-120523) | UserPro <=5.1.17 unauth privilege escalation to administrator via form_role (PoC, lab recipe,… | `Python` |
 
 </details>
 
