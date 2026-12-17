@@ -23,7 +23,7 @@
 
 [![Region](https://img.shields.io/badge/Region-Tokyo%20%C2%B7%20JP-6A0572?style=flat-square&labelColor=0a0007)](https://github.com/im0xfay)
 [![Focus](https://img.shields.io/badge/Focus-CVE%20Research-2b0a3e?style=flat-square&labelColor=0a0007)](https://github.com/im0xfay)
-[![Mode](https://img.shields.io/badge/Mode-Lab-verified%20or%20it%20does%20not%20ship-2b0a3e?style=flat-square&labelColor=0a0007)](https://github.com/im0xfay)
+[![Mode](https://img.shields.io/badge/Mode-Lab--verified%20or%20it%20does%20not%20ship-2b0a3e?style=flat-square&labelColor=0a0007)](https://github.com/im0xfay)
 [![Repos](https://img.shields.io/badge/Repos-26%20public-0a0007?style=flat-square&labelColor=0a0007)](https://github.com/im0xfay?tab=repositories)
 
 `find the root cause · prove it in the lab · report the negative`
