@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=im0xfay&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&v=2&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=im0xfay&show_icons=true&hide_rank=true&count_private=true&v=3&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="stats"/>
 <img height="165" src="https://streak-stats.demolab.com/?user=im0xfay&background=0a0007&border=6A0572&stroke=6A0572&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=B48EAD&dates=8B8B8B&currStreakNum=C084FC&sideNums=C084FC" alt="streak"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=im0xfay&layout=compact&langs_count=8&hide=html,css&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="languages"/>
