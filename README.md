@@ -15,8 +15,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0007,50:6A0572,100:2b0a3e&height=170&width=1200&section=header&text=0xfay&fontSize=46&fontColor=C084FC&fontAlignY=36&desc=Offensive%20Security%20Researcher%20%C2%B7%20CVE%20Research%20%C2%B7%20Exploit%20Development&descAlignY=62&descSize=17" alt="0xfay"/>
 </a>
 
-[![handle](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=52&duration=2600&pause=2400&color=C084FC&center=true&vCenter=true&width=900&height=86&lines=0xfay)](https://github.com/im0xfay)
-
 [![roles](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1100&color=B48EAD&center=true&vCenter=true&width=920&height=44&lines=CVE%20Research%20%2F%2F%20Exploit%20Development;Root%20cause%20first%2C%20then%20the%20tool;Lab-verified%20or%20it%20does%20not%20ship;The%20bug%20is%20the%20source%2C%20not%20the%20banner;A%20negative%20result%20is%20still%20a%20result)](https://github.com/im0xfay)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0007,50:6A0572,100:0a0007&height=3&width=1000"/>
@@ -38,7 +36,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=im0xfay&show_icons=true&hide_rank=false&count_private=true&include_all_commits=true&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=im0xfay&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="stats"/>
 <img height="165" src="https://streak-stats.demolab.com/?user=im0xfay&background=0a0007&border=6A0572&stroke=6A0572&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=B48EAD&dates=8B8B8B&currStreakNum=C084FC&sideNums=C084FC" alt="streak"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=im0xfay&layout=compact&langs_count=8&hide=html,css&bg_color=0a0007&title_color=C084FC&text_color=B48EAD&icon_color=A855F7&border_color=6A0572" alt="languages"/>
