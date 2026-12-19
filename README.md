@@ -165,6 +165,9 @@ Reporting a negative result is still reporting. *"It cannot be exploited"* is a 
 [![GitHub](https://img.shields.io/badge/GitHub-im0xfay-6A0572?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0a0007)](https://github.com/im0xfay)
 [![Telegram](https://img.shields.io/badge/Telegram-@im0xfay-6A0572?style=for-the-badge&logo=telegram&logoColor=C084FC&labelColor=0a0007)](https://t.me/im0xfay)
 
+> Also known as **0xFay** / **0xfay** — this profile is the one and only account.
+> Any other GitHub account named `0xFay` or similar is *not* me.
+
 </div>
 
 ---
